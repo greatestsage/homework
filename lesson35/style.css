@@ -1,0 +1,30 @@
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-size: 22px;
+  font-family: sans-serif;
+  text-align: center;
+  margin: 15% auto;
+}
+
+th,
+td,
+caption {
+  border: 2px solid black;
+  padding: 3px 6px;
+}
+
+caption {
+  border-bottom: 0;
+  font-weight: bold;
+  font-size: 26px;
+}
+
+th {
+  text-transform: uppercase;
+}
+
+th:nth-child(n + 6),
+td:nth-child(n + 6) {
+  color: red;
+}
